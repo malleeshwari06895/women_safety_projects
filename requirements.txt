@@ -1,0 +1,7 @@
+Flask
+SpeechRecognition
+PyAudio
+scikit-learn
+nltk
+geopy
+requests
